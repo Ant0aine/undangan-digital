@@ -1,0 +1,83 @@
+body {
+    background-color: #f4f4f4;
+    font-family: 'Work Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.card {
+    background-color: white;
+    max-width: 500px;
+    width: 90%;
+    margin: 20px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    text-align: center;
+    border-top: 5px solid #d4af37;
+}
+
+.header h1 {
+    font-family: 'Sacramento', cursive;
+    font-size: 4rem;
+    color: #d4af37;
+    margin: 0;
+}
+
+.header p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.guest-section {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.guest-section p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+#guest-name {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #333;
+    margin: 5px 0 0 0;
+}
+
+.details h3, .details h4 {
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.details p {
+    margin: 5px 0;
+    line-height: 1.6;
+}
+
+.footer {
+    margin-top: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.footer .salam {
+    margin-top: 20px;
+}
+
+.footer h2 {
+    font-family: 'Sacramento', cursive;
+    font-size: 2.5rem;
+    color: #d4af37;
+    margin-top: 10px;
+}
